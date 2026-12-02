@@ -20,18 +20,60 @@ Si quieres preguntarme algo de **Linux, Windows Server, Active Directory, redes 
 
 Fuera de la pantalla: me gusta la bici.
 
-## Lo que me interesa
+## 🧠 Áreas de enfoque
 
-| | |
-|---|---|
-| 🖥️ **Sistemas** | Linux, Windows Server y Active Directory |
-| 🌐 **Redes** | VLAN, OSPF, NAT y reglas de acceso |
-| 🔐 **Seguridad** | Endurecer sistemas y el modelo Zero Trust |
-| 📦 **Servicios** | Docker, Nginx y máquinas virtuales |
+<table>
+  <tr>
+    <td align="center" width="25%">🖥️<br><b>Sistemas</b><br><sub>Linux · Windows Server · AD</sub></td>
+    <td align="center" width="25%">🌐<br><b>Redes</b><br><sub>VLAN · OSPF · NAT · ACL</sub></td>
+    <td align="center" width="25%">🔐<br><b>Ciberseguridad</b><br><sub>Hardening · Zero Trust</sub></td>
+    <td align="center" width="25%">📦<br><b>Infraestructura</b><br><sub>Docker · Nginx · VMs</sub></td>
+  </tr>
+</table>
 
-## Con lo que trabajo
+---
 
-**Sistemas:** Linux, Windows Server
-**Programación:** Bash, PowerShell, Python, JavaScript
-**Infraestructura:** Docker, Nginx, Kubernetes, VMware
-**Redes y seguridad:** Cisco Packet Tracer, Active Directory, Fortinet, Nmap, Zero Trust
+## 🛠️ Lenguajes y herramientas
+
+###  Sistemas operativos
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,windows&theme=dark" alt="Sistemas operativos">
+</p>
+
+###  Scripting y programación
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=bash,powershell,py,js&theme=dark" alt="Scripting">
+</p>
+
+###  Frontend
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Frontend">
+</p>
+
+###  Backend y bases de datos
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,mysql&theme=dark" alt="Backend">
+</p>
+
+###  Infraestructura y DevOps
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,nginx,kubernetes&theme=dark" alt="Infraestructura">
+</p>
+
+###  Redes y seguridad
+<p align="center">
+  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer">
+  <img src="https://img.shields.io/badge/Active_Directory-003A70?style=for-the-badge&logo=microsoft&logoColor=white" alt="Active Directory">
+  <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware">
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Nmap">
+  <img src="https://img.shields.io/badge/Hack_The_Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box">
+  <img src="https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortinet">
+  <img src="https://img.shields.io/badge/Zero_Trust-00C27A?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Zero Trust">
+</p>
+
+### 🧰 Herramientas
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Herramientas">
+</p>
+
+---
