@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.gif" width="100%" alt="Hola, soy Raúl">
+  <img src="banner-v2.gif" width="100%" alt="Hola, soy Raúl">
 </p>
 
 <p align="center">
