@@ -86,22 +86,6 @@
 
 ---
 
-## 🚀 Proyectos destacados
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 [Cloudium Labs · Red y sistemas](https://github.com/RUYA237/cloudium-labs-infraestructura)
-5 sedes y 400 empleados. **VLAN, OSPF, ACL y NAT** en Packet Tracer + **Active Directory**, GPO, cuotas FSRM, NTFS/ABE, DC adicional, monitorización y maquetas con **Sysprep**.
-
-![Cisco](https://img.shields.io/badge/-Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![Windows Server](https://img.shields.io/badge/-Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
-![AD](https://img.shields.io/badge/-Active_Directory-003A70?style=flat-square&logo=microsoft&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
 ### 🏢 [Intranet corporativa contenerizada](https://github.com/RUYA237/PROYECTO-WEB-3-TRIMESTRE--1-ASIR)
 Frontend + **API REST Node/Express** + **MySQL 8**, orquestado con **Docker Compose** detrás de **Nginx** como proxy inverso. Transacciones SQL con `ROLLBACK`.
 
