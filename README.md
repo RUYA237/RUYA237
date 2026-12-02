@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-v4.gif" width="100%" alt="Hola, soy Raúl">
+  <img src="banner-v5.gif" width="100%" alt="Hola, soy Raúl">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 
 ## Sobre mí
 
-Estudio **2º de ASIR** en **Xtart Alcorcón** y me interesa sobre todo la **ciberseguridad**. Me gusta montar cosas y romperlas para entender por qué fallan.
+Estudio **2º de ASIR** y me interesa sobre todo la **ciberseguridad**. Me gusta montar cosas y romperlas para entender por qué fallan.
 
 Hice mis prácticas en **Accenture**, en el equipo de **Zero Trust**, y ahora trabajo en un proyecto final que simula la red de una asesoría con tres sedes.
 
