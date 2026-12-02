@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Raúl Yagüe — terminal de presentación">
+  <img src="banner.gif" width="100%" alt="Hola, soy Raúl">
 </p>
 
 <p align="center">
@@ -9,29 +9,30 @@
 
 ---
 
-## `cat sobre-mi.txt`
+## Sobre mí
 
-- Estudio **2º de ASIR** (Administración de Sistemas Informáticos en Red) en **Xtart Alcorcón**, con foco en **ciberseguridad**.
-- Prácticas en **Accenture**, en el área de **Zero Trust Security** (fundamentos de Fortinet y modelo Zero Trust).
-- Proyecto intermodular de 2º: infraestructura para una asesoría con **3 sedes** (firewall con `nftables`, VPN, AD con dos DC, PostgreSQL, monitorización y copias).
-- **Homelab** propio para self-hosting con Docker y máquinas virtuales.
-- Practico seguridad ofensiva en **Hack The Box**.
-- Ahora mismo aprendo: hardening de Linux, `nftables`, WireGuard, Active Directory avanzado y Python para automatizar.
-- Pregúntame por: **Linux, Windows Server, Active Directory, VLAN/OSPF y Docker**.
-- Fuera de la terminal: en bici.
+Estudio **2º de ASIR** en **Xtart Alcorcón** y me interesa sobre todo la **ciberseguridad**. Me gusta montar cosas y romperlas para entender por qué fallan.
 
-## `ls ./areas/`
+Hice mis prácticas en **Accenture**, en el equipo de **Zero Trust**, y ahora trabajo en un proyecto final que simula la red de una asesoría con tres sedes.
 
-| Área | Temas |
+En casa tengo un **laboratorio** donde pruebo servicios propios y máquinas virtuales. Los fines de semana resuelvo retos en **Hack The Box**.
+
+Si quieres preguntarme algo de **Linux, Windows Server, Active Directory, redes o Docker**, escríbeme.
+
+Fuera de la pantalla: me gusta la bici.
+
+## Lo que me interesa
+
+| | |
 |---|---|
-| 🖥️ Sistemas | Linux · Windows Server · Active Directory |
-| 🌐 Redes | VLAN · OSPF · NAT · ACL |
-| 🔐 Ciberseguridad | Hardening · Zero Trust · Hack The Box |
-| 📦 Infraestructura | Docker · Nginx · máquinas virtuales |
+| 🖥️ **Sistemas** | Linux, Windows Server y Active Directory |
+| 🌐 **Redes** | VLAN, OSPF, NAT y reglas de acceso |
+| 🔐 **Seguridad** | Endurecer sistemas y el modelo Zero Trust |
+| 📦 **Servicios** | Docker, Nginx y máquinas virtuales |
 
-## `cat stack.txt`
+## Con lo que trabajo
 
 **Sistemas:** Linux, Windows Server
-**Scripting:** Bash, PowerShell, Python, JavaScript
+**Programación:** Bash, PowerShell, Python, JavaScript
 **Infraestructura:** Docker, Nginx, Kubernetes, VMware
 **Redes y seguridad:** Cisco Packet Tracer, Active Directory, Fortinet, Nmap, Zero Trust
