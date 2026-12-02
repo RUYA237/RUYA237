@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f14"/>
+      <stop offset="1" stop-color="#101a22"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#14303a" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="260" rx="14" fill="url(#bg)"/>
+  <rect width="1000" height="260" rx="14" fill="url(#grid)" opacity="0.5"/>
+  <!-- barra de ventana -->
+  <rect x="0" y="0" width="1000" height="34" rx="14" fill="#18222b"/>
+  <rect x="0" y="22" width="1000" height="12" fill="#18222b"/>
+  <circle cx="22" cy="17" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="17" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="17" r="6" fill="#27c93f"/>
+  <text x="500" y="22" text-anchor="middle" font-family="monospace" font-size="13" fill="#7d8ea0">raul@asir: ~ — zsh</text>
+  <!-- contenido tipo terminal -->
+  <g font-family="'JetBrains Mono', 'DejaVu Sans Mono', monospace" font-size="20">
+    <text x="32" y="80" fill="#00ff9c">raul@asir</text><text x="150" y="80" fill="#7d8ea0">:</text><text x="162" y="80" fill="#4fc3f7">~</text><text x="176" y="80" fill="#e6edf3">$ whoami</text>
+    <text x="32" y="118" fill="#e6edf3" font-size="34" font-weight="700">Raúl Yagüe</text>
+    <text x="32" y="150" fill="#00ff9c" font-size="18">Estudiante de 2º ASIR · Sistemas, redes y ciberseguridad</text>
+    <text x="32" y="186" fill="#7d8ea0">$ cat rol.txt</text>
+    <text x="32" y="212" fill="#e6edf3">Administrador de sistemas en formación · Linux · Active Directory · Zero Trust</text>
+    <text x="32" y="238" fill="#00ff9c">$ _</text>
+  </g>
+</svg>
