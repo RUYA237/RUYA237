@@ -18,7 +18,7 @@ Trabajo con **Linux, Windows Server, Active Directory, redes, Docker y Kubernete
 
 ## 🧠 Áreas de enfoque
 
-<table>
+<table width="100%">
   <tr>
     <td align="center" width="25%">🖥️<br><b>Sistemas</b><br><sub>Linux · Windows Server · AD</sub></td>
     <td align="center" width="25%">🌐<br><b>Redes</b><br><sub>VLAN · OSPF · NAT · ACL</sub></td>
