@@ -4,7 +4,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Madrid-Espa%C3%B1a-0b0f14?style=flat-square&logo=googlemaps&logoColor=00ff9c" alt="Madrid">
-  <img src="https://img.shields.io/badge/Disponible-pr%C3%A1cticas%20y%20primer%20empleo-00ff9c?style=flat-square" alt="Disponible">
 </p>
 
 ---
