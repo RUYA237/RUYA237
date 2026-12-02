@@ -12,9 +12,7 @@
 
 Estudio **2º de ASIR** y me interesa sobre todo la **ciberseguridad**. Me gusta montar cosas y romperlas para entender por qué fallan.
 
-Hice mis prácticas en **Accenture**, en el equipo de **Zero Trust**, y ahora trabajo en un proyecto final que simula la red de una asesoría con tres sedes.
-
-En casa tengo un **laboratorio** donde pruebo servicios propios y máquinas virtuales. Los fines de semana resuelvo retos en **Hack The Box**.
+Hice mis prácticas en **Accenture**, en el equipo de **Zero Trust**,.
 
 Si quieres preguntarme algo de **Linux, Windows Server, Active Directory, redes o Docker**, escríbeme.
 
