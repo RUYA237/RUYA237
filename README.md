@@ -54,6 +54,7 @@ Trabajo con **Linux, Windows Server, Active Directory, redes, Docker y Kubernete
 ###  Infraestructura y DevOps
 <p align="center">
   <img src="https://skillicons.dev/icons?i=docker,nginx,kubernetes&theme=dark" alt="Infraestructura">
+  <img src="https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white" alt="Podman">
 </p>
 
 ###  Redes y seguridad
