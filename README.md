@@ -12,7 +12,7 @@
 
 Estudio **2º de ASIR** y me interesa sobre todo la **ciberseguridad**. Me gusta montar cosas y romperlas para entender por qué fallan.
 
-Hice mis prácticas en **Accenture**, en el equipo de **Zero Trust**,.
+Hice mis prácticas en **Accenture**, en el equipo de **Zero Trust**.
 
 Si quieres preguntarme algo de **Linux, Windows Server, Active Directory, redes o Docker**, escríbeme.
 
