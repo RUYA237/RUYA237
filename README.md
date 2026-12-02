@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-v5.gif" width="100%" alt="Hola, soy Raúl">
+  <img src="banner-v6.gif" width="100%" alt="Raúl Yagüe Hidalgo">
 </p>
 
 <p align="center">
