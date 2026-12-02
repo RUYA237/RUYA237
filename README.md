@@ -10,13 +10,11 @@
 
 ## Sobre mí
 
-Estudio **2º de ASIR** y me interesa sobre todo la **ciberseguridad**. Me gusta montar cosas y romperlas para entender por qué fallan.
+Estudiante de **2º de ASIR** con especialización en **ciberseguridad**. Realicé mis prácticas en **Accenture**, en el área de **Zero Trust Security**.
 
-Hice mis prácticas en **Accenture**, en el equipo de **Zero Trust**.
+Trabajo con **Linux, Windows Server, Active Directory, redes, Docker y Kubernetes**, orientado a la administración de sistemas y a la seguridad de la infraestructura.
 
-Si quieres preguntarme algo de **Linux, Windows Server, Active Directory, redes o Docker**, escríbeme.
-
-Fuera de la pantalla: me gusta la bici.
+---
 
 ## 🧠 Áreas de enfoque
 
